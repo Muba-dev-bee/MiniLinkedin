@@ -84,3 +84,26 @@ export async function signOut() {
     return { error: 'Failed to sign out.' };
   }
 }
+
+const updateProfileSchema = z.object({
+    displayName: z.string().min(2, 'Name must be at least 2 characters.').optional(),
+    photoURL: z.string().url('Invalid URL.').optional(),
+});
+
+export async function updateUserProfile(values: z.infer<typeof updateProfileSchema>) {
+    if (!auth.currentUser) {
+        return { error: 'You must be logged in to update your profile.' };
+    }
+
+    const validatedFields = updateProfileSchema.safeParse(values);
+    if (!validatedFields.success) {
+        return { error: 'Invalid fields!' };
+    }
+    
+    try {
+        await updateProfile(auth.currentUser, validatedFields.data);
+        return { success: 'Profile updated successfully!' };
+    } catch (error) {
+        return { error: 'Failed to update profile.' };
+    }
+}
