@@ -8,7 +8,7 @@ export default function LoginPage() {
       <CardHeader className="text-center">
         <div className="flex justify-center items-center gap-2">
             <Sparkles className="h-6 w-6 text-primary" />
-            <CardTitle className="text-2xl font-bold tracking-tight">AuthSpark</CardTitle>
+            <CardTitle>AuthSpark</CardTitle>
         </div>
         <CardDescription>
           Sign in or create an account to continue
