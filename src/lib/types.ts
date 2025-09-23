@@ -39,3 +39,11 @@ export type PostInput = {
 export type CommentInput = {
     content: string;
 }
+
+export type Notification = {
+  id: string;
+  type: 'like' | 'comment' | 'follow';
+  createdAt: string; // ISO string
+  actor: PublicUser;
+  post?: { id: string; content: string };
+};

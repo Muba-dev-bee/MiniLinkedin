@@ -2,7 +2,7 @@
 import { auth } from '@/lib/firebase';
 import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query';
 import { type User as FirebaseUser } from 'firebase/auth';
-import type { Post, PublicUserWithSocial, PostInput } from './types';
+import type { Post, PublicUserWithSocial, PostInput, Notification } from './types';
 
 
 const API_BASE_URL = process.env.NEXT_PUBLIC_API_BASE_URL || 'http://localhost:3000/api';
@@ -158,5 +158,17 @@ export const useSearch = (query: string) => {
       queryKey: ['search', query],
       queryFn: () => fetcher(`/search?q=${encodeURIComponent(query)}`),
       enabled: !!query,
+    });
+};
+
+// Notification Hook
+export const useNotifications = (since?: string) => {
+    const sinceParam = since ? `?since=${encodeURIComponent(since)}` : '';
+    return useQuery<{ notifications: Notification[] }>({
+        queryKey: ['notifications', since],
+        queryFn: () => fetcher(`/notifications${sinceParam}`),
+        enabled: !!auth.currentUser,
+        refetchInterval: 30 * 1000, // 30 seconds
+        refetchIntervalInBackground: true,
     });
 };
