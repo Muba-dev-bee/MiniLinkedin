@@ -1,0 +1,12 @@
+C:\workspace\personal\MiniLinkedin\miniLinkedin.Server\Domain\bin\Debug\net8.0\Domain.deps.json
+C:\workspace\personal\MiniLinkedin\miniLinkedin.Server\Domain\bin\Debug\net8.0\Domain.dll
+C:\workspace\personal\MiniLinkedin\miniLinkedin.Server\Domain\bin\Debug\net8.0\Domain.pdb
+C:\workspace\personal\MiniLinkedin\miniLinkedin.Server\Domain\obj\Debug\net8.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\workspace\personal\MiniLinkedin\miniLinkedin.Server\Domain\obj\Debug\net8.0\Domain.AssemblyInfoInputs.cache
+C:\workspace\personal\MiniLinkedin\miniLinkedin.Server\Domain\obj\Debug\net8.0\Domain.AssemblyInfo.cs
+C:\workspace\personal\MiniLinkedin\miniLinkedin.Server\Domain\obj\Debug\net8.0\Domain.csproj.CoreCompileInputs.cache
+C:\workspace\personal\MiniLinkedin\miniLinkedin.Server\Domain\obj\Debug\net8.0\Domain.sourcelink.json
+C:\workspace\personal\MiniLinkedin\miniLinkedin.Server\Domain\obj\Debug\net8.0\Domain.dll
+C:\workspace\personal\MiniLinkedin\miniLinkedin.Server\Domain\obj\Debug\net8.0\refint\Domain.dll
+C:\workspace\personal\MiniLinkedin\miniLinkedin.Server\Domain\obj\Debug\net8.0\Domain.pdb
+C:\workspace\personal\MiniLinkedin\miniLinkedin.Server\Domain\obj\Debug\net8.0\ref\Domain.dll
