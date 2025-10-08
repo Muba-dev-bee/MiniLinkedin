@@ -69,16 +69,12 @@ export async function signInWithEmail(values: z.infer<typeof signInSchema>) {
 
 export async function signInWithGoogle() {
   const provider = new GoogleAuthProvider();
-  if (process.env.NEXT_PUBLIC_GOOGLE_CLIENT_ID) {
-    provider.setCustomParameters({
-      'client_id': process.env.NEXT_PUBLIC_GOOGLE_CLIENT_ID
-    });
-  }
   try {
     const result = await signInWithPopup(auth, provider);
     return { success: 'Signed in successfully!', user: result.user };
   } catch (error: any) {
     let errorMessage = 'Google sign-in was cancelled or failed.';
+    // More specific error handling can be added here if needed
     if (error.code) {
       errorMessage = `Google Sign-in Error (${error.code}): ${error.message}`;
     }
